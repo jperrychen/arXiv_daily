@@ -1,440 +1,440 @@
 ---
-title: 2026-11-29｜底层视觉与视频论文速览
+title: 2026-12-06｜底层视觉与视频论文速览
 author: AI论文助手
 digest: 每周自动抓取 arXiv 计算机视觉方向论文，筛选底层视觉与视频处理相关工作，并汇总摘要、链接与关键词。
 cover: ../images/cover.png
 ---
 
-# 2026-11-29｜底层视觉与视频论文速览
+# 2026-12-06｜底层视觉与视频论文速览
 
-生成时间：2026-11-29
+生成时间：2026-12-06
 
 本期从 arXiv cs.CV 最新论文中按关键词筛选，覆盖底层视觉、视频处理相关方向。共收录 30 篇，排序优先考虑关键词命中数量，其次参考提交时间。
 
 ## 快速列表
 
-1. 底层视觉｜GRUN: Generalized Retinex Unfolding Network for Image Restoration｜2026-11-23
-2. 底层视觉｜Improving and Expanding Video Editing Capabilities Without Videos｜2026-11-25
-3. 底层视觉｜Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs｜2026-11-25
-4. 底层视觉｜DocDUR-Net: Degradation-Aware Unified Document Image Restoration｜2026-11-25
-5. 底层视觉｜Diffusion Steering via Adaptive Reward Estimation and Resampling｜2026-11-25
-6. 底层视觉｜Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models｜2026-11-25
-7. 底层视觉｜LiDAR Intensity Reconstruction with Limited Real Data: An Architecture Benchmark under Fixed-Epoch Training｜2026-11-25
-8. 底层视觉｜Counting Beyond Frames: Codec Motion Tells Frozen Diffusion VLMs How Many｜2026-11-25
-9. 底层视觉｜Motion Beyond Pixels: Learning Future Visual Representations for Object-Centric Dynamics｜2026-11-25
-10. 底层视觉｜ChemoMAE: Self-Supervised Spectral Representation Learning Reveals Chemical Heterogeneity in Historical Wood｜2026-11-25
-11. 底层视觉｜Physics-Guided Generative Modelling of Oxy-Combustion Flame Images: From Conditional LSGANs to Denoising Diffusion Models｜2026-11-25
-12. 底层视觉｜Score-based Black-box Attack via Adversarial Condition Guided Diffusion Model｜2026-11-25
-13. 底层视觉｜M$^{2}$AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation｜2026-11-25
-14. 底层视觉｜Semantic State Reading for Joint Image-Semantic Diffusion Transformers｜2026-11-25
-15. 底层视觉｜TORE: Token-Wise Taylor Order Selection via Decomposed Residual Error Estimation for Diffusion Acceleration｜2026-11-25
-16. 底层视觉｜Weakly Conditioned Diffusion Model Augmentation for Prostate Segmentation｜2026-11-25
-17. 视频处理｜Loop4D: Embodied World Modeling with 4D VAEs and Looped Diffusion Transformers｜2026-11-25
-18. 视频处理｜Non-Linear Motion from Two Frames: Cubic Hermite Trajectories for Video Frame Interpolation｜2026-11-25
-19. 底层视觉｜Spe3DUp: Faithful Trajectory Distillation for Fast Image-to-3D Generation｜2026-11-25
-20. 底层视觉｜Exploring the Design Factors of Pixel-space Diffusion｜2026-11-25
-21. 底层视觉｜SIA: Selective Image Analogy｜2026-11-25
-22. 底层视觉｜LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing｜2026-11-25
-23. 底层视觉｜PRISM: Perceptual Rate-Controllable Extreme Image Compression with Visual State-Space Models｜2026-11-25
-24. 底层视觉｜DriftWAM: Faster World-Action Models via Action-Aware Video Drifting｜2026-11-25
-25. 底层视觉｜What Is Redundant at High Resolution? Efficient Attention and Feed-Forward Design for All-in-One Image Restoration｜2026-11-25
-26. 视频处理｜LLMVC: Large Language Model-Guided Generative Video Compression｜2026-11-25
-27. 底层视觉｜ProPolar: Progressive Polar Decomposition for Implicit Neural Representations｜2026-11-25
-28. 底层视觉｜Measuring and Predicting Image-Token Repair Boundaries in Vision-Language Models｜2026-11-24
-29. 底层视觉｜DreamTour: Layout Steering for Training-Free World Exploration｜2026-11-24
-30. 底层视觉｜JetDiffusion: Pushing the Speed Limits of Video Generation with NVFP4 Sparse Attention｜2026-11-24
+1. 底层视觉｜PLSS-UDA: Pseudo-Label Self-Selection for Unsupervised Domain Adaptive Image Deblurring｜2026-12-03
+2. 底层视觉｜Not All Noise Is Harmful: Towards Perception-Aware and Controllable Joint RAW Image Denoising and Demosaicing｜2026-12-01
+3. 底层视觉｜Let Diffusion Turn to Fidelity: A One-Step x-Prediction Diffusion Model for Faithful Real-World Image Super-Resolution｜2026-12-01
+4. 底层视觉｜ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?｜2026-12-03
+5. 底层视觉｜Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing｜2026-12-03
+6. 底层视觉｜DexNDF: Object-Aware Geometric Dexterous Hand Priors｜2026-12-03
+7. 底层视觉｜RealRecon: Learning 3D Reconstruction on Real-World Data｜2026-12-03
+8. 底层视觉｜Preference-guided Pareto enhancement for complementary low-light object detection｜2026-12-03
+9. 底层视觉｜More Than One Way to Crack an Egg: Manner-Conditioned Egocentric Video Generation of Everyday Actions｜2026-12-03
+10. 底层视觉｜Cosmos as a Few-Shot Robot Learner｜2026-12-03
+11. 底层视觉｜Unified Physical-Digital Face Security across Lossy Channels｜2026-12-03
+12. 视频处理｜Efficient Generative Video Compression with Causal Latent Modeling｜2026-12-03
+13. 底层视觉｜REPR: Representation Reconstruction for End-to-End Tuning with Latent Diffusion Models｜2026-12-03
+14. 底层视觉｜Gaussian Mixture Models on SE(2): A Method for Sparsifying Position-Orientation Data｜2026-12-03
+15. 底层视觉｜SARe++: Appearance-Aware 3D Fragment Reassembly with Online Diffusion Reinforcement｜2026-12-03
+16. 底层视觉｜Lip Readers Are Good Teachers but Blind Critics: Lip-Reading-Supervised Latent Diffusion for a Photoreal Digital Human｜2026-12-03
+17. 底层视觉｜CoLE: Coordinated Learning and Evolution of Acceleration Policies for Video Diffusion｜2026-12-03
+18. 底层视觉｜AgriTATSR: Agricultural Task-Aware Thermal Super-Resolution for Crop Water Stress Assessment｜2026-12-03
+19. 底层视觉｜CAMSR: Content-Aware State Space Model for Lightweight Image Super-Resolution｜2026-12-03
+20. 底层视觉｜GRIPWorld: Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance｜2026-12-03
+21. 底层视觉｜Nostos: Towards Place Permanence in Interactive World Generation｜2026-12-03
+22. 底层视觉｜AfterMath: Predicting 3D World Motion from Human and Robot Actions｜2026-12-02
+23. 底层视觉｜SparkStreamer: A unified acceleration framework for streaming audio-visual generation｜2026-12-02
+24. 底层视觉｜Infinite Fourier Features: A Harmonic Generalization of Fourier Feature Networks｜2026-12-02
+25. 底层视觉｜MU-FIQA: Verification-Margin Supervision and Dual-Stream Fusion for Face Image Quality Assessment｜2026-12-02
+26. 底层视觉｜MotionCast: Motion Forecasting for Dynamic Memory in Real-Time World Models｜2026-12-02
+27. 底层视觉｜Harnessing Intact Semantic Representation for Discrete Visual Generation｜2026-12-02
+28. 底层视觉｜Policy Forcing: Learning KV Cache Masking Policy for AR Video Generation｜2026-12-02
+29. 底层视觉｜KFCAvatar: Training-Free Keyframe Control for Talking Avatar Generation｜2026-12-02
+30. 视频处理｜Lightweight No-Reference Video Quality Assessment for Consumer Devices With Dual Heterogeneously Pre-Trained CNNs and Trainable-Range Control｜2026-12-02
 
 ## 论文摘要
 
-### 1. GRUN: Generalized Retinex Unfolding Network for Image Restoration
+### 1. PLSS-UDA: Pseudo-Label Self-Selection for Unsupervised Domain Adaptive Image Deblurring
 
 - 方向：底层视觉
-- 作者：Rihan Zhang, Fengyang Xiao, Yuhan Chen, Chunming He, Sina Farsiu
-- 日期：2026-11-23
-- 分类：cs.CV, cs.AI
-- 关键词：image restoration、denoising、deblurring、low-light enhancement、low-level vision
-- arXiv：2611.31690v1
+- 作者：Jie Zhang, Sishi Zhu, Xiao Luo, Xuming He, Weijia Wen
+- 日期：2026-12-03
+- 分类：cs.CV
+- 关键词：deblurring、image quality assessment
+- arXiv：2612.05207v1
 
 摘要：
 
-Image restoration remains a fundamental challenge in low-level vision, requiring methods that handle diverse degradations while preserving scene structures and details. We revisit classical Retinex theory and propose a Generalized Retinex formulation that extends the illumination-reflectance decomposition into a Retinex-inspired content-environment factorization prior for image restoration. The key idea is to restore images using two learned factors: a content-dominant response (generalized reflectance) capturing s...
+Deep learning has driven significant advances in image deblurring, yet mainstream supervised methods heavily rely on labeled paired data and suffer from severe domain shift, leading to poor generalization on unseen target domains. To address these challenges, we propose PLSS-UDA, a Mean Teacher-based framework for unsupervised domain-adaptive blind image deblurring. To the best of our knowledge, this is the first work to systematically apply Mean Teacher-based pseudo-labeling to cross-domain deblurring. Specificall...
 
-### 2. Improving and Expanding Video Editing Capabilities Without Videos
+### 2. Not All Noise Is Harmful: Towards Perception-Aware and Controllable Joint RAW Image Denoising and Demosaicing
 
 - 方向：底层视觉
-- 作者：Ji Xie, Yanhao Jia, Xiangpeng Yang, Martin Q. Ma, Sihan Xu, Erik Cambria, et al.
-- 日期：2026-11-25
+- 作者：Qianjun Huang, Qingguo Liu, Hui Zeng, Kai Zhang, Jian Yang
+- 日期：2026-12-01
+- 分类：cs.CV
+- 关键词：image denoising、denoising
+- arXiv：2612.01004v1
+
+摘要：
+
+RAW image denoising and demosaicing play a critical role in the early stages of the image signal processing (ISP) pipeline. Previous methods handle them sequentially, which can introduce error propagation. Unified restoration, such as joint denoising and demosaicing (JDD), has become a widely adopted paradigm and achieves impressive performance. Nonetheless, under constraints of model capacity and low-light conditions, these methods tend to apply overly aggressive denoising, causing notable smearing effects and the...
+
+### 3. Let Diffusion Turn to Fidelity: A One-Step x-Prediction Diffusion Model for Faithful Real-World Image Super-Resolution
+
+- 方向：底层视觉
+- 作者：Luyang Xiao, Zijiu Yang, Yong Liu, Yanyin Guo, Junwei Li
+- 日期：2026-12-01
+- 分类：cs.CV
+- 关键词：image super-resolution、denoising
+- arXiv：2612.00983v1
+
+摘要：
+
+Diffusion models substantially improve perceptual quality in real-world image super-resolution through rich generative priors. However, existing methods still struggle to preserve fidelity to the low-resolution input, often leading to inconsistencies in reconstructed textures. Recently, JiT has demonstrated that x-prediction, which directly predicts clean features, enables more accurate denoising than velocity prediction, offering a new perspective for improving reconstruction fidelity. Motivated by this insight, w...
+
+### 4. ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?
+
+- 方向：底层视觉
+- 作者：Yusuf Dalva, Arpit Bansal, Ashwini Pokle, Peyman Milanfar, Mauricio Delbracio
+- 日期：2026-12-03
 - 分类：cs.CV
 - 关键词：denoising
-- arXiv：2611.34941v1
+- arXiv：2612.06314v1
 
 摘要：
 
-Image editing models can follow a wide range of instructions, but video editing models still lag behind, limited in part by the difficulty of collecting paired source and edited videos. Is it possible to transfer advanced image editing capabilities to video editors without new paired videos? We introduce Image-to-Video Transfer (I2VT), which improves pretrained video editors and expands them to new editing tasks using an image editor. It enables efficient post-training with no architectural changes and no new video...
+Training generative vision models natively across multiple resolutions and aspect ratios is costly with standard patch-based tokenizers. The visual token count grows linearly with image area, while the cost of computing self-attention scores in a diffusion transformer (DiT) grows quadratically with token count. We introduce ScaleTok, a continuous visual tokenizer that decouples latent sequence length from the patch grid. Its Continuous Aspect-Aware Positional Embeddings (CAPE) crop a shared coordinate grid to each...
 
-### 3. Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs
-
-- 方向：底层视觉
-- 作者：Agelos Kratimenos, Kostas Daniilidis, Evangelos Chatzipantazis
-- 日期：2026-11-25
-- 分类：cs.RO, cs.CV
-- 关键词：denoising
-- arXiv：2611.34914v1
-
-摘要：
-
-Vision-language-action models (VLAs) are capable low-level controllers, but they tie where objects go to the layouts they were trained on: when objects are moved or obstacles block the way, they carry them to the wrong place or into collisions. Fine-tuning on new layouts needs robot data for each one and erodes skills the model already has. We introduce Cairn, which keeps the VLA frozen and steers it at test time along learned 3D trajectories of the object in its gripper. A small prior reads point clouds of the sce...
-
-### 4. DocDUR-Net: Degradation-Aware Unified Document Image Restoration
+### 5. Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing
 
 - 方向：底层视觉
-- 作者：Haowei Xu, Peirong Zhang, Xuhan Zheng, Lianwen Jin
-- 日期：2026-11-25
-- 分类：cs.CV
-- 关键词：image restoration
-- arXiv：2611.34860v1
-
-摘要：
-
-Captured document images often suffer from diverse degradations caused by uncontrolled imaging conditions, which reduce readability and obscure fine text structures. Single-degradation restoration methods are usually trained and deployed for individual degradation types, and therefore require model selection before restoration. Unified restoration models alleviate the need to maintain multiple restoration networks by sharing one network across tasks, but representative unified document image restoration methods sti...
-
-### 5. Diffusion Steering via Adaptive Reward Estimation and Resampling
-
-- 方向：底层视觉
-- 作者：Abinitha Gourabathina, Sana Tonekaboni, Marzyeh Ghassemi, Akbar Rafiey
-- 日期：2026-11-25
+- 作者：Hao Phung, Matan Levy, Kfir Aberman, Hadar Averbuch-Elor
+- 日期：2026-12-03
 - 分类：cs.CV
 - 关键词：denoising
-- arXiv：2611.34839v1
+- arXiv：2612.06310v1
 
 摘要：
 
-Text-to-image diffusion models can generate images that satisfy complex prompts, yet often produce images that omit requested objects, attributes, or relationships. We ask if models can more reliably generate text-aligned images by redistributing probability toward their more successful outcomes. We propose TrailMix, a training-free method that uses the base model's distribution of possible outcomes to adaptively guide generation toward better text alignment. During denoising, TrailMix generates inexpensive lookahe...
+Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch. In this work, we uncover a consistent computational asymmetry between the source and target tokens, find...
 
-### 6. Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models
+### 6. DexNDF: Object-Aware Geometric Dexterous Hand Priors
 
 - 方向：底层视觉
-- 作者：Dezhi Luo, Fengyuan Yu, Haotian Zhang, Zehong Zhao, Ran Ji, Siyuan An, et al.
-- 日期：2026-11-25
-- 分类：cs.CV, cs.AI, cs.LG, cs.MM
+- 作者：Zuhao Liu, Tolga Birdal
+- 日期：2026-12-03
+- 分类：cs.RO, cs.CV, stat.ML
 - 关键词：denoising
-- arXiv：2611.34813v1
+- arXiv：2612.06306v1
 
 摘要：
 
-Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the visual medium, unfolding directly in the frames rather than through language or code. Whether this native route is in fact the more reliable path to visual reasoning has not been tested against a symbolic alternative under the same conditions...
+Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric neural distance field. We represent revolute joints on a product of circles via our TorusHand. Through embodiment-specific embeddings, object-aware grasp pooling, and negative sampling, we learn a shared conditional field, which is formulated as an energy-based model, that connects distance-field gradients to the Riemann...
 
-### 7. LiDAR Intensity Reconstruction with Limited Real Data: An Architecture Benchmark under Fixed-Epoch Training
+### 7. RealRecon: Learning 3D Reconstruction on Real-World Data
 
 - 方向：底层视觉
-- 作者：Christopher M. Coovrey, Aniruddha Bora
-- 日期：2026-11-25
+- 作者：Nicolas von Lützow, Katharina Schmid, Matthias Nießner
+- 日期：2026-12-03
+- 分类：cs.CV
+- 关键词：denoising
+- arXiv：2612.06201v1
+
+摘要：
+
+3D generative models reconstruct complete and detailed geometry from a handful of images, yet they learn almost exclusively from synthetic data, since real-world captures are incomplete and cannot trivially serve as targets for denoising-based training. We present RealRecon, which facilitates training a scene-level generative 3D reconstruction model on real-world data. A teacher trained on synthetic scenes with simulated scans completes real-world scans. A student is then trained on the completed scenes for 3D reco...
+
+### 8. Preference-guided Pareto enhancement for complementary low-light object detection
+
+- 方向：底层视觉
+- 作者：Augustina C. Amakor, Sebastian Peitz
+- 日期：2026-12-03
 - 分类：cs.CV, cs.LG
-- 关键词：denoising
-- arXiv：2611.34724v1
+- 关键词：image enhancement
+- arXiv：2612.06155v1
 
 摘要：
 
-Physics-derived simulation can supplement scarce real-world LiDAR intensity measurements, but its effectiveness depends on the learning architecture and the amount of real training data available. We benchmark nine neural architectures for LiDAR intensity reconstruction from depth, semantic labels, incidence angle, and material reflectance, using real SemanticKITTI and synthetic VoxelScape range-image data. All models follow a fixed 20-epoch protocol; this controls the number of training passes, not the computation...
+Low-light image enhancement usually produces single enhanced images, although different enhancement trade-offs may preserve complementary object information. We propose a detector-aware multiobjective framework that formulates a lightweight zero-reference light- and contrast-enhancement (LE-CE) network as a six-objective problem and uses preference-guided Pareto exploration to generate multiple representations of the same low-light image. Rather than combining the objectives through fixed scalarization and varying...
 
-### 8. Counting Beyond Frames: Codec Motion Tells Frozen Diffusion VLMs How Many
+### 9. More Than One Way to Crack an Egg: Manner-Conditioned Egocentric Video Generation of Everyday Actions
 
 - 方向：底层视觉
-- 作者：Zhuoqin Li, Jiayu Ding, Ge Li
-- 日期：2026-11-25
+- 作者：Prajwal Gatti, Simon Jenni, Fabian Caba Heilbron, Dima Damen
+- 日期：2026-12-03
 - 分类：cs.CV
 - 关键词：denoising
-- arXiv：2611.34657v1
+- arXiv：2612.05906v1
 
 摘要：
 
-Counting how many times something happens is among the simplest questions about a video and among the hardest for video-language models, autoregressive and diffusion alike. The difficulty lies between the frames: a model samples only a few of them, while each repetition unfolds as movement in between. Video codecs already record this movement densely as block displacements, and codec-based video models use it to shape their visual input. We are the first to show that this motion provides direct evidence for the cou...
+Two people rarely perform the same action the same way. One may use a different grasp, hand, tool, or speed, yet reach the same outcome. We call these different ways of performing an action 'manners'. In contrast, current video generators often default to a single common manner when generating daily actions. We introduce manner-conditioned generation, the task of envisaging an action in a desired manner within a given scene. As manners are often hard to describe but easy to demonstrate, we specify each with a few r...
 
-### 9. Motion Beyond Pixels: Learning Future Visual Representations for Object-Centric Dynamics
-
-- 方向：底层视觉
-- 作者：Chengzhi Zhao, Juelin Li, Zhennan Wang, Sheng Wang, Zhuoman Liu, Yuhao Lu, et al.
-- 日期：2026-11-25
-- 分类：cs.CV, cs.AI, cs.RO
-- 关键词：denoising
-- arXiv：2611.34644v1
-
-摘要：
-
-Many embodied world models predict future states in latent spaces optimized for RGB reconstruction, which do not explicitly prioritize object-level semantics and geometry relevant to motion generation. We present MotionRep, a visual representation world model that jointly generates future DINO representations and 3D object flow, coupling semantic and geometric information with object-centric dynamics. To make high-dimensional DINO features amenable to generative modeling, we introduce DINO-VAE, which combines tempo...
-
-### 10. ChemoMAE: Self-Supervised Spectral Representation Learning Reveals Chemical Heterogeneity in Historical Wood
+### 10. Cosmos as a Few-Shot Robot Learner
 
 - 方向：底层视觉
-- 作者：Ryuji Yamaguchi, Miyuki Matsuo
-- 日期：2026-11-25
-- 分类：cs.LG, cs.CV
-- 关键词：denoising
-- arXiv：2611.34581v1
-
-摘要：
-
-In historical timber buildings, multiple environmental factors act over centuries on wood whose chemical composition varies across anatomical regions, producing complex patterns of degradation. Understanding how timber members degrade is important for the effective conservation and restoration of historical buildings, yet the mechanisms underlying these patterns remain unclear. To investigate these mechanisms, we used self-supervised learning to establish a common basis for comparing specimens from timber members t...
-
-### 11. Physics-Guided Generative Modelling of Oxy-Combustion Flame Images: From Conditional LSGANs to Denoising Diffusion Models
-
-- 方向：底层视觉
-- 作者：Imane Er-rabhi, Gorkem Oztarlik, Jean Caudal, Renaud Gaudron
-- 日期：2026-11-25
-- 分类：cs.CV
-- 关键词：denoising
-- arXiv：2611.34568v1
-
-摘要：
-
-Validating industrial oxy-combustion burner designs traditionally requires costly experimental campaigns in which each operating condition is physically reproduced on an instrumented rig and imaged via OH* chemiluminescence, rendering iterative design exploration prohibitively slow. This work develops deep generative surrogate models that map a 15-dimensional vector of continuous operating parameters (thermal power, swirl numbers, momentum ratios, mixture fractions, etc.) directly to a $512\times64$ heat-release fl...
-
-### 12. Score-based Black-box Attack via Adversarial Condition Guided Diffusion Model
-
-- 方向：底层视觉
-- 作者：Yuhang Chen, Chih-Hong Cheng, Kurt Debattista, Siddartha Khastgir, Xingyu Zhao
-- 日期：2026-11-25
-- 分类：cs.CV
-- 关键词：denoising
-- arXiv：2611.34564v1
-
-摘要：
-
-Generative models enable unrestricted adversarial attacks that aim to fool classifiers while preserving the natural appearance and semantics of the original image. However, existing diffusion-based black-box attacks largely rely on transferability from surrogates, making their effectiveness sensitive to differences between surrogate and victim. Improving transferability can also distort semantic content and degrade image quality. Moreover, retaining the original prompt to preserve fidelity leaves the diffusion mode...
-
-### 13. M$^{2}$AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation
-
-- 方向：底层视觉
-- 作者：Liufan Tan, Tong Wang, Yuehao Yin, Jian Chen, Yihang Yin, Ying Qu, et al.
-- 日期：2026-11-25
+- 作者：Zhuoyang Chen, Jiahang Cao, Hanzhong Guo, Qihao Zheng, Chunfeng Song, Ping Luo, et al.
+- 日期：2026-12-03
 - 分类：cs.RO, cs.CV
 - 关键词：denoising
-- arXiv：2611.34560v1
+- arXiv：2612.05803v1
 
 摘要：
 
-Effective robotic manipulation calls for multimodal memory and rapid adaptation to shifts in contact dynamics. However, many existing policies, which retain either visual or wrench history, may miss key cues from the other modality. Moreover, even with wrench memory, fixed policies can struggle when contact conditions shift at deployment. To this end, we introduce M$^{2}$AdaptVLA, a vision-language-action model that integrates visual and wrench memories with predictive test-time adaptation. For visual memory, the m...
+Pretrained world models offer a potential foundation for data-efficient robot learning, yet the best way to extract useful representations for control is unclear. We investigate Cosmos3-Nano-16B as a few-shot robot learner, freezing its weights and training only a lightweight behavior-cloning head. We evaluate ten tasks across MetaWorld, Franka Kitchen, and Adroit with 5, 10, or 25 demonstrations per task. Control performance depends strongly on readout location, denoising stage, and robot-state conditioning. Under...
 
-### 14. Semantic State Reading for Joint Image-Semantic Diffusion Transformers
+### 11. Unified Physical-Digital Face Security across Lossy Channels
 
 - 方向：底层视觉
-- 作者：Guanxi Lai, Zixuan Li, Zhiwei Li, Qi Li
-- 日期：2026-11-25
+- 作者：Wenbo Xu, Ziqi Sheng, Wei Lu, Xiangyang Luo
+- 日期：2026-12-03
 - 分类：cs.CV
 - 关键词：denoising
-- arXiv：2611.34279v1
+- arXiv：2612.05590v1
 
 摘要：
 
-Pretrained visual representations improve diffusion-transformer training, yet exploiting both global context and local spatial structure requires deciding which semantic states to model and how to access them. We introduce Semantic State Reading (SSR), which jointly denoises image latents, a global CLS token encoding image-level context, and a compact patch state preserving spatial correspondence. SSR couples this global-local modeling with distinct reading paths: local states are fused with corresponding image tok...
+Practical facial authentication requires a single unified detector that generalizes across digital manipulations and physical presentation attacks while surviving lossy transmission channels. However, naive unification exposes two structural bottlenecks: (1) cross-task evidence suppression in joint training, where missing physical spoofing textures on digital or diffusion forgeries cause the physical branch to output negative residuals that cancel positive forgery evidence; and (2) asymmetric probe sensitivity unde...
 
-### 15. TORE: Token-Wise Taylor Order Selection via Decomposed Residual Error Estimation for Diffusion Acceleration
-
-- 方向：底层视觉
-- 作者：Lei Tang, Baoquan Zhang, Yakun Zhang, Yunming Ye
-- 日期：2026-11-25
-- 分类：cs.CV
-- 关键词：denoising
-- arXiv：2611.34261v1
-
-摘要：
-
-Diffusion models excel at image and video generation, but iterative denoising incurs substantial inference latency. Recent token-adaptive acceleration methods select Taylor prediction orders for the full-model residual using shallow-layer proxy scores. However, candidate orders are evaluated on these proxy features but used to predict the full-model residual, creating a proxy--target mismatch: the proxy-preferred order may not minimize residual prediction error. To address this mismatch, we propose \textbf{TORE} (\...
-
-### 16. Weakly Conditioned Diffusion Model Augmentation for Prostate Segmentation
-
-- 方向：底层视觉
-- 作者：Chibike Ugbam, Muhammad Bilal, Jia Wu, Shafaq Murad, Rizwan Qureshi, Hazrat Ali
-- 日期：2026-11-25
-- 分类：eess.IV, cs.AI, cs.CV
-- 关键词：denoising
-- arXiv：2611.34230v1
-
-摘要：
-
-Deep learning models for prostate MRI segmentation often struggle to generalize when trained on limited heterogeneous data, leading to boundary errors and over-segmentation. We present an augmentation framework using mask-conditioned synthetic and diverse T2-weighted MRI volumes to improve boundary precision and reduce over-segmentation. We employ a 2.5D weakly mask-conditioned denoising diffusion probabilistic model (DDPM) via channel concatenation. The diffusion model conditions on stacks of adjacent binary masks...
-
-### 17. Loop4D: Embodied World Modeling with 4D VAEs and Looped Diffusion Transformers
+### 12. Efficient Generative Video Compression with Causal Latent Modeling
 
 - 方向：视频处理
-- 作者：Gen Li, Fan Luo, Mengjun Lin, Shu Han, Bohan Li, Hao Zhao
-- 日期：2026-11-25
+- 作者：Chuqin Zhou, Xiaoyue Ling, Yunuo Chen, Yongqi Zhai, Jing Wang, Guo Lu
+- 日期：2026-12-03
 - 分类：cs.CV
 - 关键词：video compression
-- arXiv：2611.34199v1
+- arXiv：2612.05520v1
 
 摘要：
 
-Predicting the outcomes of robotic manipulation requires modeling both visual appearance and evolving 3D geometry. This poses two challenges: video compression can obscure fine-grained robot motion, while jointly predicting RGB and geometry demands sufficient generative capacity. We introduce Loop4D, a framework that addresses these challenges through motion-preserving 4D representations and recurrent generative refinement. Our 4D VAE encodes RGB and pointmap sequences into compact spatiotemporal latents while pres...
+Generative video codecs can synthesize realistic textures at ultra-low bitrates where conventional codecs exhibit severe perceptual degradation. However, the pursuit of increasingly powerful generative priors has resulted in systems that are computationally expensive, temporally unstable, and challenging to train and deploy. We present CGVC, a Causal Generative Video Compression framework designed for practical efficiency. We observe that tokenizer design plays a more important role in reconstruction quality than i...
 
-### 18. Non-Linear Motion from Two Frames: Cubic Hermite Trajectories for Video Frame Interpolation
-
-- 方向：视频处理
-- 作者：Md Rifat Ur Rahman, Md Abtahi Majeed Chowdhury, Md Sakib Hossain Shovon, Jaesik Choi, Mohammad Ali Moni
-- 日期：2026-11-25
-- 分类：cs.CV
-- 关键词：frame interpolation
-- arXiv：2611.34143v1
-
-摘要：
-
-Two-frame video frame interpolation commonly resamples endpoint optical flow by the query time, which selects a constant-velocity straight-line path even though the same endpoint displacement is compatible with many intermediate trajectories. We present HermiteVFI, which replaces independent query-time motion prediction with one explicit continuous trajectory per pixel. The measured endpoint displacement fixes the two trajectory positions, while two latent endpoint derivatives learned from the frame pair control th...
-
-### 19. Spe3DUp: Faithful Trajectory Distillation for Fast Image-to-3D Generation
+### 13. REPR: Representation Reconstruction for End-to-End Tuning with Latent Diffusion Models
 
 - 方向：底层视觉
-- 作者：Liangchao Xu, Jiaye Fu, Youtian Lin, Feihu Zhang, Yao Yao
-- 日期：2026-11-25
+- 作者：Haowen Cui, Ge Wu, Shuo Chen, Jiajun Zhu, Chuanye Wang, Bo Dai, et al.
+- 日期：2026-12-03
 - 分类：cs.CV
 - 关键词：denoising
-- arXiv：2611.34141v1
+- arXiv：2612.05496v1
 
 摘要：
 
-Recent 3D generative models can produce high-quality meshes with complex structures and fine geometric details, with broad applications in games, film, and digital design. However, high-quality generation typically relies on long multi-step sampling processes that repeatedly evaluate large networks, leading to long inference times. At the same time, reference-driven tasks such as game-asset reconstruction and product digitization demand close correspondence to the input image: generated geometry must faithfully rec...
+Representation alignment has emerged as an effective approach for end-to-end training of latent diffusion models. However, semantic supervision from pretrained visual representations in existing end-to-end methods is confined to specific components of latent diffusion models. In this paper, we introduce REPresentation Reconstruction (REPR), a new framework for end-to-end training that extends pretrained semantic supervision throughout the entire latent diffusion pipeline. REPR augments input images with learnable t...
 
-### 20. Exploring the Design Factors of Pixel-space Diffusion
+### 14. Gaussian Mixture Models on SE(2): A Method for Sparsifying Position-Orientation Data
 
 - 方向：底层视觉
-- 作者：Mang Ning, Le Zhang, Albert Ali Salah, Itir Onal Ertugrul, Jintao Zhang
-- 日期：2026-11-25
-- 分类：cs.CV, cs.LG
+- 作者：Remco Duits, Finn Sherry, Leanne Vis, Luis Zavala-Mandragon
+- 日期：2026-12-03
+- 分类：cs.CV, math.AP, math.DG
 - 关键词：denoising
-- arXiv：2611.34093v1
+- arXiv：2612.05485v1
 
 摘要：
 
-In this paper, we introduce EiT by exploring the key design factors of pixel-space diffusion from three perspectives: model architecture, representation, and frequency domain. Inspired by Denoising Autoencoders (DAE) which perform denoising through a bottleneck, we construct a U-shaped pixel diffusion transformer that performs explicit compression along the channel dimension. In terms of representation, we find that both pixel and latent diffusion transformers exhibit a three-stage representation dynamics across la...
+We introduce multi-scale roto-translational total variation (MS-RT-TV) flow, a translation, rotation, and scaling equivariant multi- scale crossing-preserving flow on images via total variation flows on continuous wavelet transform (CWT) coefficients. We prove SIM(2)- equivariance of the effective operators in the image domain, and we show how the flows move locally along specific geodesics that can be approx- imated with specific exponential curves in SIM(2). For this we prove an approximation theorem, and show th...
 
-### 21. SIA: Selective Image Analogy
+### 15. SARe++: Appearance-Aware 3D Fragment Reassembly with Online Diffusion Reinforcement
 
 - 方向：底层视觉
-- 作者：Amirhossein Alimohammadi, Kian Izadpanah, Bardiya Kariminia, Yiorgos Chrysanthou, Ali Mahdavi-Amiri
-- 日期：2026-11-25
+- 作者：Hanze Jia, Chunshi Wang, Ziao Liu, Feiyuan Qu, Tan Tang, Dazhen Deng, et al.
+- 日期：2026-12-03
 - 分类：cs.CV, cs.GR
 - 关键词：denoising
-- arXiv：2611.33894v1
+- arXiv：2612.05199v1
 
 摘要：
 
-Image analogy transfers a demonstrated transformation from a before/after pair (A, A') to a new query image B. Existing methods assume all changes in (A, A') should be fully transferred, limiting flexibility when users want only a subset of the demonstrated edits. We introduce Selective Image Analogy (SIA), a new setting where a single demonstration pair encodes multiple edits, and the user selects at inference time which edits to apply to B. To support this, we curate a multi-edit analogy dataset with full-edit an...
+Real-world fragment reassembly often requires both surface appearance and assembly-level structural feedback. However, existing generative methods remain largely geometry-centric, leaving texture cues under-exploited. They also suffer from a mismatch between training and evaluation, as local denoising or flow-matching objectives only indirectly reflect the quality of the final assembled object. We present SARe++, an appearance-aware and reward-optimized framework for 3D fragment reassembly. To address the lack of l...
 
-### 22. LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing
+### 16. Lip Readers Are Good Teachers but Blind Critics: Lip-Reading-Supervised Latent Diffusion for a Photoreal Digital Human
 
 - 方向：底层视觉
-- 作者：Yankuan Chi, Xin Lin, Baihan Yang, Yuheng Liu, Jason Li, Truong Nguyen
-- 日期：2026-11-25
-- 分类：cs.CV
+- 作者：Kaloyan Chernev
+- 日期：2026-12-03
+- 分类：cs.CV, cs.GR, cs.LG
 - 关键词：denoising
-- arXiv：2611.33885v1
+- arXiv：2612.05183v1
 
 摘要：
 
-3D layout-controlled image editing gives users explicit control over object placement and camera viewpoint. In a sequence of edits, however, the latest image can lose the appearance of an object when it is occluded or leaves view. The target layout specifies where the object should reappear, while its appearance must be recovered from earlier observations. We introduce LayoutRecall, a multi-round editor that stores and reuses appearance in the local coordinate systems of 3D boxes. Box-Surface Latent Memory retains...
+We make the mouth of a photoreal game-engine character (a MetaHuman) readable by fine-tuning a latent-diffusion lip-sync model, LatentSync 1.6, with the loss of an automatic lip reader. The lip reader scores a one-step estimate of the clean frames. Alongside it are a regulariser towards the stock model, a temporal term and a mouth reconstruction term. Two readers score the muted video: the optimisation reader (auto_avsr) and a judge from another model family (AV-HuBERT). Comparisons are paired per clip in reader li...
 
-### 23. PRISM: Perceptual Rate-Controllable Extreme Image Compression with Visual State-Space Models
-
-- 方向：底层视觉
-- 作者：Md Adnan Faisal Hossain, Fengqing Zhu
-- 日期：2026-11-25
-- 分类：eess.IV, cs.CV
-- 关键词：image compression
-- arXiv：2611.33839v1
-
-摘要：
-
-Generative codecs built on pretrained diffusion priors achieve high perceptual quality at ultra-low bitrates (below 0.05 bpp). However, most methods still require a separate model for each bitrate, and offer no control over the amount of detail synthesized. Their rate efficiency also depends on the entropy model, where Mamba-based state-space models (SSMs) have recently improved autoregressive context modeling. However, conventional SSM scans are not aligned with the decoding order, and each decoding pass restarts...
-
-### 24. DriftWAM: Faster World-Action Models via Action-Aware Video Drifting
+### 17. CoLE: Coordinated Learning and Evolution of Acceleration Policies for Video Diffusion
 
 - 方向：底层视觉
-- 作者：Minyang Li, Siyu Xu, Yunke Wang, Ying-Cong Chen, Chang Xu, Daochang Liu
-- 日期：2026-11-25
-- 分类：cs.CV, cs.RO
-- 关键词：denoising
-- arXiv：2611.33797v1
-
-摘要：
-
-World-action models (WAMs) unify future video prediction and action generation for robotic control, but their reliance on iterative denoising incurs substantial inference costs. Distilling these models into few-step generators offers a promising route to efficient deployment, yet maintaining task performance under aggressive step reduction remains challenging. Existing methods rely on point-wise trajectory consistency distillation, which pursues high visual fidelity while leaving downstream action information unexp...
-
-### 25. What Is Redundant at High Resolution? Efficient Attention and Feed-Forward Design for All-in-One Image Restoration
-
-- 方向：底层视觉
-- 作者：Dongheon Lee, DongJae Lee, Sewhan Chun, Chanseul Cho, Youngwook Kim, Youngmin Ro, et al.
-- 日期：2026-11-25
+- 作者：Houze Zhu, Yuan Zhang, Tao Huang
+- 日期：2026-12-03
 - 分类：cs.CV, cs.AI
-- 关键词：image restoration
-- arXiv：2611.33636v1
+- 关键词：denoising
+- arXiv：2612.05037v1
 
 摘要：
 
-Multi-scale architectures are widely adopted in all-in-one image restoration (AIO-IR) to capture larger-scale context at low-resolution stages and refine details at high-resolution (HR) stages. However, processing spatially large feature maps at HR stages incurs substantial computational costs and memory traffic, making efficient HR processing challenging. To address this challenge, we propose High-resolution Global-Local Restoration (HiGLR), an efficient multi-scale AIO-IR network grounded in an analysis of spatia...
+Iterative denoising over long spatiotemporal sequences makes video diffusion inference prohibitively slow. While coordinating resolution scheduling, sparse attention, and prediction reuse promises substantial speedups, existing methods rely on isolated heuristics, static recipes, or deployment-level stacks, failing to address decisions that are both sample-dependent and sequentially coupled. We introduce CoLE (Coordinated Learning and Evolution), a two-stage framework that pairs sample-adaptive policy learning with...
 
-### 26. LLMVC: Large Language Model-Guided Generative Video Compression
-
-- 方向：视频处理
-- 作者：Lebin Zhou, Zhenghao Chen, Nam Ling, Wei Wang, Wei Jiang
-- 日期：2026-11-25
-- 分类：cs.CV
-- 关键词：video compression
-- arXiv：2611.33580v1
-
-摘要：
-
-Recent generative video methods achieve strong perceptual compression by encoding videos into compact latent representations and reconstructing them with powerful generative decoders. However, visual encoders must compress both high-level semantics and dense visual details into a unified latent space, which complicates entropy coding and decoding and may cause semantic drift under aggressive compression. In this work, we propose Large Language Model-Guided Video Compression (LLMVC), which leverages the summarizatio...
-
-### 27. ProPolar: Progressive Polar Decomposition for Implicit Neural Representations
+### 18. AgriTATSR: Agricultural Task-Aware Thermal Super-Resolution for Crop Water Stress Assessment
 
 - 方向：底层视觉
-- 作者：Pureum Kim, Younggeon Ryu, Dongyoon Lee, Hae Beom Lee, Kyong Hwan Jin
-- 日期：2026-11-25
+- 作者：Phan Nguyen Phu, Minh Tran Quang, Sang Nguyen Quang, Dang Bui Dinh
+- 日期：2026-12-03
 - 分类：cs.CV
 - 关键词：image super-resolution
-- arXiv：2611.33567v1
+- arXiv：2612.04969v1
 
 摘要：
 
-Implicit neural representations (INRs) capture global low-frequency structure during the early stage of training and then refine localized high-frequency details, afterwards. However, standard optimizers are agnostic to the coarse-to-fine learning behavior of INRs. Such optimizers accumulate a gradient matrix in momentum buffer and retain components misaligned with the dominant low-frequency directions in the early stage. We propose a progressively growing rank scheduler and a rank-aware learning-rate scheduler for...
+Reliable crop water stress assessment requires physiologically meaningful thermal imagery, yet low-cost UAV-mounted sensors often produce low-resolution thermal observations that limit accurate Crop Water Stress Index (CWSI) estimation. To address this issue, we propose AgriTATSR, an RGB-guided task-aware thermal image super-resolution framework for agricultural water stress monitoring. AgriTATSR consists of an Attentive Structural Guidance Stream (ASGS), which extracts hierarchical high-frequency structural priors...
 
-### 28. Measuring and Predicting Image-Token Repair Boundaries in Vision-Language Models
+### 19. CAMSR: Content-Aware State Space Model for Lightweight Image Super-Resolution
 
 - 方向：底层视觉
-- 作者：Vishal Bhutani, Prasang Gupta, Sumanth Chundru, Kevin Paul
-- 日期：2026-11-24
-- 分类：cs.CV, cs.CL
-- 关键词：image restoration
-- arXiv：2611.33388v1
+- 作者：Xiaoyan Lei, Biao Luo, Wenlong Zhang, Weifeng Cao
+- 日期：2026-12-03
+- 分类：cs.CV
+- 关键词：image super-resolution
+- arXiv：2612.04965v1
 
 摘要：
 
-Degraded images make vision-language models answer wrongly. Using synthetic paired blur, noise, and low light, we trace which clean image states can still repair those answers from the vision encoder through the language model. In four encoder models, 12 to 23 ranked tokens recover half of the full-patch effect, whereas random orders require four to fifteen times as many; encoder-free Gemma needs 22.2 versus 53.1. Full-block repair expires at a model-specific language-model crossing. The matched reverse-direction i...
+Mamba has demonstrated significant potential in image super-resolution due to its linear computational complexity and excellent long-range modeling capabilities. Existing studies typically employ multi-directional scanning to overcome Mamba's inherent causal constraints, enhancing spatial relationship modeling. However, multi-directional scanning significantly increases computational overhead, undermining Mamba's advantage in terms of computational complexity. In this work, we conduct a systematic analysis of multi...
 
-### 29. DreamTour: Layout Steering for Training-Free World Exploration
+### 20. GRIPWorld: Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance
 
 - 方向：底层视觉
-- 作者：Srikumar Sastry, Meher Gitika Karumuri, Chenqi Li, Sarosij Bose, Mellon Zhang, Allen Tu, et al.
-- 日期：2026-11-24
+- 作者：Bin Han, Zhexin Zhang, Zhixin Wu, Yangyang Xu, Jun Yu
+- 日期：2026-12-03
+- 分类：cs.RO, cs.CV
+- 关键词：denoising
+- arXiv：2612.04926v1
+
+摘要：
+
+Action-conditioned world models offer a promising route to simulating robot interactions for policy evaluation and learning. However, RGB-centric prediction learns spatial structure implicitly, while explicit geometry generation introduces additional denoising, and scene-wide objectives do not explicitly prioritize manipulation-critical regions. To address these challenges, we propose GRIPWorld, an interaction-aware robot world model with single-pass geometric guidance. An action-conditioned depth-prediction branch...
+
+### 21. Nostos: Towards Place Permanence in Interactive World Generation
+
+- 方向：底层视觉
+- 作者：Guoxi Huang
+- 日期：2026-12-03
+- 分类：cs.CV, cs.AI, cs.GR, cs.RO
+- 关键词：denoising
+- arXiv：2612.04759v1
+
+摘要：
+
+When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models lack this place permanence: even with a full lifelong key-value (KV) cache, past tokens remain in their original camera views, so the scene drifts upon return. We present Nostos, a view-aligned projective memory for streaming video diffusion transformers (DiTs) that adds only 0.115% trainable parameters without modify...
+
+### 22. AfterMath: Predicting 3D World Motion from Human and Robot Actions
+
+- 方向：底层视觉
+- 作者：Suyu Ye, Yash Jangir, Tianmin Shu, Homanga Bharadhwaj
+- 日期：2026-12-02
+- 分类：cs.CV, cs.AI, cs.RO
+- 关键词：denoising
+- arXiv：2612.04328v1
+
+摘要：
+
+Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial image, its 3D pointmap, and a sequence of intended human or robot motions, we predict how points in the scene will move. We present AfterMath, which repurposes a pretrained video diffusion backbone to forecast these trajectories in a single forward pass, without iterative denoising. On a single RTX PRO 6000 Blackwell, A...
+
+### 23. SparkStreamer: A unified acceleration framework for streaming audio-visual generation
+
+- 方向：底层视觉
+- 作者：Yuxi Liu, Zhengyang Huang, Haiming Sun, Shikun Ruan, Tengxu Sun, Tianle Liu, et al.
+- 日期：2026-12-02
 - 分类：cs.CV
 - 关键词：denoising
-- arXiv：2611.33378v1
+- arXiv：2612.04263v1
 
 摘要：
 
-Video diffusion and world models generate plausible videos but do not reliably match the requested camera direction and travel distance. We present DreamTour, a training-free framework that generates camera tours from a single image with more accurate control over camera motion. DreamTour first uses a frozen image inpainting prior to extend the photograph beyond its original field of view while preserving the input pixels. Depth-based rendering of this extended scene along the requested camera path produces approxi...
+MiniMax-H3, a 33B diffusion model, generates video with stereo sound at a quality smaller models cannot match, but it renders whole clips offline, and its weights do not fit on a consumer card. SparkStreamer is a unified acceleration framework for streaming audio-visual generation: it turns the frozen H3 into a model that generates video and stereo sound chunk by chunk (0.7 s of 24 fps video per 5-latent chunk, 4 denoising steps), from text, a first frame and a camera trajectory, for 20 s video generation. Sparse a...
 
-### 30. JetDiffusion: Pushing the Speed Limits of Video Generation with NVFP4 Sparse Attention
+### 24. Infinite Fourier Features: A Harmonic Generalization of Fourier Feature Networks
 
 - 方向：底层视觉
-- 作者：Yulun Wu, Zihan Min, Minshen Zhang, Kaiqin Kong, Ji Xie, Will Lin, et al.
-- 日期：2026-11-24
-- 分类：cs.CV, cs.LG
+- 作者：Juan Molina, Francisco Sahli Costabal
+- 日期：2026-12-02
+- 分类：cs.LG, cs.CV
 - 关键词：denoising
-- arXiv：2611.33268v1
+- arXiv：2612.04189v1
 
 摘要：
 
-Attention over long sequences is a major computational bottleneck in video generation, which can be alleviated through sparsity and low-bit quantization. We propose JetDiffusion, a video generation system built on trainable Video Sparse Quantized Attention (VSQA), with custom inference kernels that combine native NVFP4 computation and kernel fusion. At 90% sparsity, VSQA accelerates attention by 8-29x compared with FlashAttention on different hardwares. To further accelerate video generation, we combine VSQA with N...
+Fourier Feature (FF) networks alleviate the frequency bias of coordinate-based neural representations by applying a single set of sine and cosine functions to a frozen random projection. We introduce Infinite Fourier Features ($\infty$FF), a generalization in which these sine and cosine functions are replaced by periodic activations defined through structured infinite Fourier series. In the neural tangent kernel regime, we show that the resulting training dynamics couple the residual spectrum at rationally related...
+
+### 25. MU-FIQA: Verification-Margin Supervision and Dual-Stream Fusion for Face Image Quality Assessment
+
+- 方向：底层视觉
+- 作者：Mahesh Rajarapu, Praveen Kumar Chandaliya, Vishnu Chalavadi, Kiran Raja
+- 日期：2026-12-02
+- 分类：cs.CV
+- 关键词：image quality assessment
+- arXiv：2612.04166v1
+
+摘要：
+
+Face image quality assessment (FIQA) should predict the utility of a biometric sample rather than only its visual fidelity. We present MU-FIQA, a no-reference FIQA model trained without manual quality labels. Its supervision is a calibrated verification margin: frozen AdaFace IR-101 and ArcFace R50 teachers compare a degraded observation with a leave-one-out prototype of its identity and with its five most similar impostor prototypes. Twelve controlled operators at ten severities form 1.2 million deterministic virt...
+
+### 26. MotionCast: Motion Forecasting for Dynamic Memory in Real-Time World Models
+
+- 方向：底层视觉
+- 作者：Zhiyuan Zhang, Wangguandong Zheng, Yansong Qu, Quanjian Song, Zesong Yang, Anbang Wang, et al.
+- 日期：2026-12-02
+- 分类：cs.CV, cs.AI
+- 关键词：denoising
+- arXiv：2612.03795v1
+
+摘要：
+
+Long-horizon world generation requires models to both preserve past observations and reason about how the world evolves over time. Existing memory mechanisms are effective for recalling static scenes, but are less suited to dynamic entities whose future states must be inferred before historical information can be reused. We propose \textbf{MotionCast}, a unified \emph{plan--retrieve--generate} framework that explicitly couples future-state prediction with memory retrieval. MotionCast jointly models RGB videos and i...
+
+### 27. Harnessing Intact Semantic Representation for Discrete Visual Generation
+
+- 方向：底层视觉
+- 作者：Yueming Pan, Xiaolong Sun, Tianci Bi, Yongjian Zhang, Jingwen Fu, Ruoyu Feng, et al.
+- 日期：2026-12-02
+- 分类：cs.CV
+- 关键词：denoising
+- arXiv：2612.03282v1
+
+摘要：
+
+Discrete diffusion for visual generation offers a promising path toward unified multimodal modeling through its compatibility with language models and efficient parallel sampling. However, its image generation quality still lags behind continuous diffusion models. Recent advances in continuous diffusion have leveraged semantic priors from pretrained visual encoders to improve generation quality, yet their potential remains underexploited in discrete diffusion. In this paper, we propose Intact Semantic Representatio...
+
+### 28. Policy Forcing: Learning KV Cache Masking Policy for AR Video Generation
+
+- 方向：底层视觉
+- 作者：Jaa-Yeon Lee, Jong Chul Ye
+- 日期：2026-12-02
+- 分类：cs.CV, cs.AI, cs.LG
+- 关键词：denoising
+- arXiv：2612.03240v1
+
+摘要：
+
+Existing forcing strategies mitigate drift in autoregressive video diffusion models by retaining selected historical key-value (KV) cache entries. However, such rule-based retention can restrict dynamic scene evolution, introduce visual artifacts, and propagate errors under prompt changes. These limitations arise from failing to distinguish useful from conflicting history and account for its varying utility across denoising steps and prompt changes. To address these limitations, here we present a framework, Policy...
+
+### 29. KFCAvatar: Training-Free Keyframe Control for Talking Avatar Generation
+
+- 方向：底层视觉
+- 作者：Yu Zhang, Yuwang Wang, Zhiping Qiu, Jianhua Tao, Honglei Guo, Tao Yu
+- 日期：2026-12-02
+- 分类：cs.CV
+- 关键词：denoising
+- arXiv：2612.03219v1
+
+摘要：
+
+Audio-driven co-speech avatar generation has achieved impressive visual quality, yet existing methods lack frame-level spatiotemporal control over body motion. In particular, text instructions cannot precisely specify fine-grained poses or align them with exact timestamps. To address this limitation, we introduce KFCAvatar, a training-free framework that enables timestamped keyframe control for existing audio-driven avatar models. Given a reference image and sparse keyframes, KFCAvatar first constructs a dense pseu...
+
+### 30. Lightweight No-Reference Video Quality Assessment for Consumer Devices With Dual Heterogeneously Pre-Trained CNNs and Trainable-Range Control
+
+- 方向：视频处理
+- 作者：Sungman Hong, Yujeong Sim, Jinsoo Jeong, Sojung Lee
+- 日期：2026-12-02
+- 分类：eess.IV, cs.CV
+- 关键词：video quality assessment
+- arXiv：2612.03138v1
+
+摘要：
+
+Estimating perceived video quality on the device lets smartphones and streaming devices manage the quality of experience (QoE) without uploading user video. Such no-reference video quality assessment (NR-VQA) must be accurate on in-the-wild content and still fit a consumer-device budget. Convolutional neural networks (CNNs) suit this budget, as they are generally lighter than vision transformers and benefit from active research on mobile architectures, but lightweight CNN-based NR-VQA models keep an ImageNet-pre-tr...
 
 ## 关键词配置
 
